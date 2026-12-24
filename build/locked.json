@@ -1,0 +1,1416 @@
+[
+ {
+  "name": "gcc",
+  "file": "mingw-w64-ucrt-x86_64-gcc-16.2.0-8-any.pkg.tar.zst",
+  "sha": "b2c6512797a4c1f359c9aef077225b9584f2db0bc481e0c86e8df830bbf3e77f",
+  "size": 69614079,
+  "deps": [
+   "binutils",
+   "crt",
+   "headers",
+   "isl",
+   "gmp",
+   "mpfr",
+   "mpc",
+   "libgcc",
+   "libstdc++",
+   "windows-default-manifest",
+   "winpthreads",
+   "zlib",
+   "zstd"
+  ]
+ },
+ {
+  "name": "binutils",
+  "file": "mingw-w64-ucrt-x86_64-binutils-2.47-5-any.pkg.tar.zst",
+  "sha": "5a7d1127df76c2a06e37659cee57b18a3e4a59b2714e71469aa90049831a667d",
+  "size": 6625711,
+  "deps": [
+   "gettext-runtime",
+   "libwinpthread",
+   "zlib",
+   "zstd"
+  ]
+ },
+ {
+  "name": "gettext-runtime",
+  "file": "mingw-w64-ucrt-x86_64-gettext-runtime-1.0-1-any.pkg.tar.zst",
+  "sha": "ba693dda4ac375af76ce481ff3a6e7481286546cc7dc6d56c7021dae34084157",
+  "size": 417977,
+  "deps": [
+   "cc-libs",
+   "libiconv"
+  ]
+ },
+ {
+  "name": "libiconv",
+  "file": "mingw-w64-ucrt-x86_64-libiconv-1.19.1-1-any.pkg.tar.zst",
+  "sha": "8a45dc317a285a036bddd79e01505d67b79e44ff49fc3f6e7177a5ea98d098cf",
+  "size": 742799,
+  "deps": []
+ },
+ {
+  "name": "libwinpthread",
+  "file": "mingw-w64-ucrt-x86_64-libwinpthread-14.0.0.r777.g38da246f8-2-any.pkg.tar.zst",
+  "sha": "521ff237e112e56378d0a29457e88dabdccc1d8d1718d26cd813ab22e25ea875",
+  "size": 39344,
+  "deps": []
+ },
+ {
+  "name": "zlib",
+  "file": "mingw-w64-ucrt-x86_64-zlib-1.4-3-any.pkg.tar.zst",
+  "sha": "6fdf77245cf360cb487e5494178092fc6108fdc6271f8c058af84cf679be9356",
+  "size": 924740,
+  "deps": []
+ },
+ {
+  "name": "zstd",
+  "file": "mingw-w64-ucrt-x86_64-zstd-1.6.0-1-any.pkg.tar.zst",
+  "sha": "d3595d9ea9f2f8dc40c497c7386a4a666479833d9b46cc3a4ea8b70cf524e0e5",
+  "size": 564732,
+  "deps": [
+   "cc-libs"
+  ]
+ },
+ {
+  "name": "crt",
+  "file": "mingw-w64-ucrt-x86_64-crt-14.0.0.r777.g38da246f8-2-any.pkg.tar.zst",
+  "sha": "70e07cad0db01e5f2d8a84a8c30df1704a7e9e470af3eb887d08cdb6648ef8a5",
+  "size": 7502882,
+  "deps": [
+   "headers"
+  ]
+ },
+ {
+  "name": "headers",
+  "file": "mingw-w64-ucrt-x86_64-headers-14.0.0.r777.g38da246f8-2-any.pkg.tar.zst",
+  "sha": "b4e4ac07e2985c7e9e8c2a2f012ab01bc868f2e7bf8e981d9fe24fffd2283468",
+  "size": 10027754,
+  "deps": []
+ },
+ {
+  "name": "isl",
+  "file": "mingw-w64-ucrt-x86_64-isl-0.28-1-any.pkg.tar.zst",
+  "sha": "8594e01a253d5a72646c586cf5a1626c1b1c2be7c30060fe67abd9bebe3fe223",
+  "size": 1540719,
+  "deps": [
+   "gmp"
+  ]
+ },
+ {
+  "name": "gmp",
+  "file": "mingw-w64-ucrt-x86_64-gmp-6.3.0-3-any.pkg.tar.zst",
+  "sha": "c9b9a57e997e450ce420adc8878aac8a5625b918f40eba399a38b0d2cbc5aa91",
+  "size": 702295,
+  "deps": [
+   "cc-libs"
+  ]
+ },
+ {
+  "name": "mpfr",
+  "file": "mingw-w64-ucrt-x86_64-mpfr-4.2.2-5-any.pkg.tar.zst",
+  "sha": "54a8730cade5b615ad4c8dd8eb7eb3e064d69ad830b047f6b31c5e8c7d7b30ff",
+  "size": 683278,
+  "deps": [
+   "gmp",
+   "libgcc"
+  ]
+ },
+ {
+  "name": "libgcc",
+  "file": "mingw-w64-ucrt-x86_64-libgcc-16.2.0-8-any.pkg.tar.zst",
+  "sha": "433e7e569d38ceae215c996aa60ed3c0a554c83e021799d942895ab2bf47f517",
+  "size": 89538,
+  "deps": [
+   "libwinpthread"
+  ]
+ },
+ {
+  "name": "mpc",
+  "file": "mingw-w64-ucrt-x86_64-mpc-1.4.1-1-any.pkg.tar.zst",
+  "sha": "f06556e811c711ce91609484e31d358e4f495811ba29813bf2284a3b236d82ce",
+  "size": 139585,
+  "deps": [
+   "gmp",
+   "mpfr"
+  ]
+ },
+ {
+  "name": "libstdc++",
+  "file": "mingw-w64-ucrt-x86_64-libstdc++-16.2.0-8-any.pkg.tar.zst",
+  "sha": "6da2ca3989e0f9c35ba9e7caad102a4d616d579985c68dd0f03169c950a524af",
+  "size": 960636,
+  "deps": [
+   "libgcc",
+   "libwinpthread",
+   "tzdata"
+  ]
+ },
+ {
+  "name": "tzdata",
+  "file": "mingw-w64-ucrt-x86_64-tzdata-2026f-1-any.pkg.tar.zst",
+  "sha": "dd8af2f770b3241d8c299343c12cd4d7e3b94c47195608158d28788a01575323",
+  "size": 225917,
+  "deps": []
+ },
+ {
+  "name": "windows-default-manifest",
+  "file": "mingw-w64-ucrt-x86_64-windows-default-manifest-20260815-1-any.pkg.tar.zst",
+  "sha": "b39039f754a600cc0dec49df7d675a59a3cb2b63691d91b4ae60735ee7075eca",
+  "size": 2652,
+  "deps": []
+ },
+ {
+  "name": "winpthreads",
+  "file": "mingw-w64-ucrt-x86_64-winpthreads-14.0.0.r777.g38da246f8-2-any.pkg.tar.zst",
+  "sha": "69f8c86b48ef19de90537423be321ce315bb0342213532b448330a48d1408f79",
+  "size": 56022,
+  "deps": [
+   "crt",
+   "libwinpthread"
+  ]
+ },
+ {
+  "name": "cmake",
+  "file": "mingw-w64-ucrt-x86_64-cmake-4.5.2-1-any.pkg.tar.zst",
+  "sha": "2df71ca67615cb8498d4d9e075d0cf3f1b06556767880fee973ffa4d74545410",
+  "size": 23958367,
+  "deps": [
+   "cc-libs",
+   "cppdap",
+   "curl",
+   "expat",
+   "jsoncpp",
+   "libarchive",
+   "libuv",
+   "ninja",
+   "pkgconf",
+   "rhash",
+   "zlib"
+  ]
+ },
+ {
+  "name": "cppdap",
+  "file": "mingw-w64-ucrt-x86_64-cppdap-1.65.r11.g6464cd7-1-any.pkg.tar.zst",
+  "sha": "9dbf7b779531de1d47374c69421b0eb5f6152aea61dc725b012a053c96a213d8",
+  "size": 528949,
+  "deps": [
+   "cc-libs"
+  ]
+ },
+ {
+  "name": "curl",
+  "file": "mingw-w64-ucrt-x86_64-curl-8.24.0-1-any.pkg.tar.zst",
+  "sha": "e0d2d2a3b89cc3b61e7fd19199ba22fd0754279058fc35fb20ac5a73c515f653",
+  "size": 2179917,
+  "deps": [
+   "brotli",
+   "libidn2",
+   "libpsl",
+   "zlib",
+   "zstd",
+   "ca-certificates",
+   "libssh2",
+   "openssl",
+   "nghttp2",
+   "ngtcp2",
+   "nghttp3"
+  ]
+ },
+ {
+  "name": "brotli",
+  "file": "mingw-w64-ucrt-x86_64-brotli-1.2.1-2-any.pkg.tar.zst",
+  "sha": "bbb3902c8d814bb32e8dee71859ec8742f74ed94ef3e8d2da23518caf329e168",
+  "size": 522187,
+  "deps": []
+ },
+ {
+  "name": "libidn2",
+  "file": "mingw-w64-ucrt-x86_64-libidn2-2.3.8-5-any.pkg.tar.zst",
+  "sha": "64d0be239a20c841919f5f3d085c77cb9c631e4ecbfcfb14ba7ca668b5026ebc",
+  "size": 173272,
+  "deps": [
+   "gettext-runtime",
+   "libiconv",
+   "libunistring"
+  ]
+ },
+ {
+  "name": "libunistring",
+  "file": "mingw-w64-ucrt-x86_64-libunistring-1.5-1-any.pkg.tar.zst",
+  "sha": "4e95c884bba699a77973645ea39a106708c68011e40d793088a72e58ebbc25f5",
+  "size": 876487,
+  "deps": [
+   "libiconv"
+  ]
+ },
+ {
+  "name": "libpsl",
+  "file": "mingw-w64-ucrt-x86_64-libpsl-0.23.3-1-any.pkg.tar.zst",
+  "sha": "3e7ff095afb0443626e3b8496d78431429675c6af683c3610268a92600ad5b22",
+  "size": 109428,
+  "deps": [
+   "gettext-runtime",
+   "libiconv",
+   "libidn2",
+   "libunistring"
+  ]
+ },
+ {
+  "name": "ca-certificates",
+  "file": "mingw-w64-ucrt-x86_64-ca-certificates-20261123-2-any.pkg.tar.zst",
+  "sha": "115709532a5db44918bba5c9d02fe12773963d7a9ec86051c3b34f1e2cd3ec74",
+  "size": 397210,
+  "deps": [
+   "p11-kit"
+  ]
+ },
+ {
+  "name": "p11-kit",
+  "file": "mingw-w64-ucrt-x86_64-p11-kit-0.26.6-1-any.pkg.tar.zst",
+  "sha": "837ec9421987bc663bcac1bdc6bb4d3250e1449bc5cc406cdb769d2a89d6df6f",
+  "size": 668098,
+  "deps": [
+   "libffi",
+   "libtasn1",
+   "gettext-runtime"
+  ]
+ },
+ {
+  "name": "libffi",
+  "file": "mingw-w64-ucrt-x86_64-libffi-3.8.3-1-any.pkg.tar.zst",
+  "sha": "b34142533d04a900377450afd19f634a520cb2bd22d44ab42bdd6de4c35191f5",
+  "size": 55126,
+  "deps": []
+ },
+ {
+  "name": "libtasn1",
+  "file": "mingw-w64-ucrt-x86_64-libtasn1-4.21.0-2-any.pkg.tar.zst",
+  "sha": "3aebc3458de49f6c8bc22aabcc9f8eddec643d8d01bd56f683aa1074b0998f6f",
+  "size": 200559,
+  "deps": [
+   "cc-libs"
+  ]
+ },
+ {
+  "name": "libssh2",
+  "file": "mingw-w64-ucrt-x86_64-libssh2-1.11.1-4-any.pkg.tar.zst",
+  "sha": "ee2cff90a12579e42cc3fd1362097f46b32b1f61b19a9137c70d4afe0251f3a9",
+  "size": 439146,
+  "deps": [
+   "openssl",
+   "zlib"
+  ]
+ },
+ {
+  "name": "openssl",
+  "file": "mingw-w64-ucrt-x86_64-openssl-4.1.1-3-any.pkg.tar.zst",
+  "sha": "1359ca71bb15cabd8104a0421eaf88af72e3fbaec56c8789fcb28678908e9a12",
+  "size": 12546342,
+  "deps": [
+   "ca-certificates"
+  ]
+ },
+ {
+  "name": "nghttp2",
+  "file": "mingw-w64-ucrt-x86_64-nghttp2-1.72.0-1-any.pkg.tar.zst",
+  "sha": "040113a6fde57ce4f5891f5c7c1d96cca3df4576e6d6d3f285949e328c460ebc",
+  "size": 248029,
+  "deps": []
+ },
+ {
+  "name": "ngtcp2",
+  "file": "mingw-w64-ucrt-x86_64-ngtcp2-1.27.0-1-any.pkg.tar.zst",
+  "sha": "8352209adf87aa4f4c27166c1c9061798274d2ed6347a2b8463e2ddecfda5f80",
+  "size": 396532,
+  "deps": [
+   "gnutls",
+   "openssl"
+  ]
+ },
+ {
+  "name": "gnutls",
+  "file": "mingw-w64-ucrt-x86_64-gnutls-3.8.14-3-any.pkg.tar.zst",
+  "sha": "21b88a6c28596cdfcfe569cc51cf6eacdbaae31d1e3090fcffb81599be980d73",
+  "size": 3840431,
+  "deps": [
+   "cc-libs",
+   "brotli",
+   "gettext-runtime",
+   "gmp",
+   "leancrypto",
+   "libidn2",
+   "libtasn1",
+   "libunistring",
+   "libwinpthread",
+   "nettle",
+   "p11-kit",
+   "zlib",
+   "zstd"
+  ]
+ },
+ {
+  "name": "leancrypto",
+  "file": "mingw-w64-ucrt-x86_64-leancrypto-1.9.1-1-any.pkg.tar.zst",
+  "sha": "d47538da711595db411e2c218d913a61a43da3cfd95da3728c6aed0005ead648",
+  "size": 6697738,
+  "deps": [
+   "libwinpthread",
+   "cc-libs"
+  ]
+ },
+ {
+  "name": "nettle",
+  "file": "mingw-w64-ucrt-x86_64-nettle-4.0-1-any.pkg.tar.zst",
+  "sha": "47b49f1723ef2c75ff3042b6e463910c47cdffa3342e175b6409fb9d630e64ed",
+  "size": 576939,
+  "deps": [
+   "cc-libs",
+   "gmp"
+  ]
+ },
+ {
+  "name": "nghttp3",
+  "file": "mingw-w64-ucrt-x86_64-nghttp3-1.20.0-1-any.pkg.tar.zst",
+  "sha": "b90c9c0b7c61499dd45170d77d78be32919754b44dc7cd21c4e3ac310cab0e41",
+  "size": 179092,
+  "deps": []
+ },
+ {
+  "name": "expat",
+  "file": "mingw-w64-ucrt-x86_64-expat-2.11.0-1-any.pkg.tar.zst",
+  "sha": "7bdbb4069fa5540252e03dd91e4914278d1f3735514da7adf45396fba071e7a7",
+  "size": 205658,
+  "deps": []
+ },
+ {
+  "name": "jsoncpp",
+  "file": "mingw-w64-ucrt-x86_64-jsoncpp-1.9.8-1-any.pkg.tar.zst",
+  "sha": "c8bf6af2e6d7972f748f738ba8e510777437dcfd50846c378bc6e0990ce7ce2d",
+  "size": 205504,
+  "deps": [
+   "cc-libs"
+  ]
+ },
+ {
+  "name": "libarchive",
+  "file": "mingw-w64-ucrt-x86_64-libarchive-3.8.12-1-any.pkg.tar.zst",
+  "sha": "5392691337c2073d5d06f6180b492b5f184c93e07ea201ecdda0ef87911e68db",
+  "size": 2491803,
+  "deps": [
+   "bzip2",
+   "expat",
+   "libb2",
+   "libiconv",
+   "lz4",
+   "pcre2",
+   "xz",
+   "zlib",
+   "zstd"
+  ]
+ },
+ {
+  "name": "bzip2",
+  "file": "mingw-w64-ucrt-x86_64-bzip2-1.0.8-4-any.pkg.tar.zst",
+  "sha": "f03a2174034ddd2d96cecd34f617c5f8e2ef86c812b8d2bb3b8875257f2c8bfa",
+  "size": 94396,
+  "deps": []
+ },
+ {
+  "name": "libb2",
+  "file": "mingw-w64-ucrt-x86_64-libb2-0.98.1-3-any.pkg.tar.zst",
+  "sha": "dfb554635119d3c46adb00c9d0c589bb38d1cb0781b10ecf31de07ce388bd0c0",
+  "size": 24592,
+  "deps": [
+   "cc-libs"
+  ]
+ },
+ {
+  "name": "lz4",
+  "file": "mingw-w64-ucrt-x86_64-lz4-1.11.1-3-any.pkg.tar.zst",
+  "sha": "0ecc9880b20cf7a1d82bf079a1b4272d9093abfa1a40a299cef4dd9bcf364d4e",
+  "size": 273451,
+  "deps": []
+ },
+ {
+  "name": "pcre2",
+  "file": "mingw-w64-ucrt-x86_64-pcre2-10.50-2-any.pkg.tar.zst",
+  "sha": "27d024ddb232d43f899f7f0e858a27606d4948b97b206d9cd1046b0bffc3e9c2",
+  "size": 2503111,
+  "deps": [
+   "bzip2",
+   "wineditline",
+   "zlib"
+  ]
+ },
+ {
+  "name": "wineditline",
+  "file": "mingw-w64-ucrt-x86_64-wineditline-2.208-1-any.pkg.tar.zst",
+  "sha": "b07b34de1669e16cfd6743691914f5a66ad4013500bbf0e4c7a7644046ae7b1c",
+  "size": 61123,
+  "deps": []
+ },
+ {
+  "name": "xz",
+  "file": "mingw-w64-ucrt-x86_64-xz-5.8.5-1-any.pkg.tar.zst",
+  "sha": "7e4c5483916e2e8419c0804a570ddc1cf1e437f4ec88e245d8c4ebad8e30102d",
+  "size": 1136875,
+  "deps": [
+   "gettext-runtime"
+  ]
+ },
+ {
+  "name": "libuv",
+  "file": "mingw-w64-ucrt-x86_64-libuv-1.53.0-1-any.pkg.tar.zst",
+  "sha": "5a89b3afb8ce3a2a6e64704f7fe2ffbf57e1fc88d6033b8dae09a4c74328bcbb",
+  "size": 226846,
+  "deps": []
+ },
+ {
+  "name": "ninja",
+  "file": "mingw-w64-ucrt-x86_64-ninja-1.13.2-1-any.pkg.tar.zst",
+  "sha": "514685563a84a6ebddbbeee7bbafae5f3994e363c49364fc4507fabcaa049f2b",
+  "size": 190474,
+  "deps": [
+   "cc-libs"
+  ]
+ },
+ {
+  "name": "pkgconf",
+  "file": "mingw-w64-ucrt-x86_64-pkgconf-1~3.0.11-2-any.pkg.tar.zst",
+  "sha": "68c157c7c19f9015b6b0b65cfef16046da6dd628aea816e2cdfe385b710263ad",
+  "size": 149408,
+  "deps": []
+ },
+ {
+  "name": "rhash",
+  "file": "mingw-w64-ucrt-x86_64-rhash-1.4.7-1-any.pkg.tar.zst",
+  "sha": "446a0192f72fa1cfd55d08c432a0ede57cda967a650b112a1ccee9d3a6153b6b",
+  "size": 406729,
+  "deps": [
+   "gettext-runtime"
+  ]
+ },
+ {
+  "name": "libplist",
+  "file": "mingw-w64-ucrt-x86_64-libplist-2.8.1-1-any.pkg.tar.zst",
+  "sha": "b77fa0555341a57d9d6481e68db264910cdfb4e83947c9714fcd1e060c215db8",
+  "size": 322791,
+  "deps": [
+   "cc-libs"
+  ]
+ },
+ {
+  "name": "gstreamer",
+  "file": "mingw-w64-ucrt-x86_64-gstreamer-1.28.10-1-any.pkg.tar.zst",
+  "sha": "59ad2550d7fd74bac92d05575e65cfbb214775dd6ef0900110ed80ba65fb7e6f",
+  "size": 3208418,
+  "deps": [
+   "cc-libs",
+   "gettext-runtime",
+   "glib2",
+   "libwinpthread"
+  ]
+ },
+ {
+  "name": "glib2",
+  "file": "mingw-w64-ucrt-x86_64-glib2-2.90.3-1-any.pkg.tar.zst",
+  "sha": "4ac92b7196ad96467ce4606133bcc116dc22de52035bba3f1979ed9780105701",
+  "size": 8293506,
+  "deps": [
+   "gettext-runtime",
+   "libffi",
+   "pcre2",
+   "zlib"
+  ]
+ },
+ {
+  "name": "gst-plugins-base",
+  "file": "mingw-w64-ucrt-x86_64-gst-plugins-base-1.28.10-1-any.pkg.tar.zst",
+  "sha": "252480d6f427f8ab8029496f1361d3634d27f48aa3c6228a7ea9dc8f0ed48a1e",
+  "size": 3490226,
+  "deps": [
+   "gettext-runtime",
+   "graphene",
+   "gstreamer",
+   "libogg",
+   "libtheora",
+   "libvorbis",
+   "libpng",
+   "libjpeg",
+   "opus",
+   "orc",
+   "pango",
+   "iso-codes",
+   "zlib"
+  ]
+ },
+ {
+  "name": "gst-plugins-good",
+  "file": "mingw-w64-ucrt-x86_64-gst-plugins-good-1.28.10-1-any.pkg.tar.zst",
+  "sha": "6574205f66a40ae624a3d2ff0a837b50bbd01fb4d295412a1b4025ca09d49124",
+  "size": 2757225,
+  "deps": [
+   "bzip2",
+   "cairo",
+   "flac",
+   "gdk-pixbuf2",
+   "gettext-runtime",
+   "glib2",
+   "gst-plugins-base",
+   "gstreamer",
+   "lame",
+   "libcaca",
+   "libjpeg",
+   "libpng",
+   "libshout",
+   "libsoup3",
+   "libvpx",
+   "libxml2",
+   "mpg123",
+   "opencore-amr",
+   "speex",
+   "taglib",
+   "twolame",
+   "wavpack",
+   "zlib"
+  ]
+ },
+ {
+  "name": "gst-plugins-bad",
+  "file": "mingw-w64-ucrt-x86_64-gst-plugins-bad-1.28.10-2-any.pkg.tar.zst",
+  "sha": "fe42435e538106c8f7613ede263f4bf54bedca71e04d93bfa3d6638b9bd3d087",
+  "size": 5355382,
+  "deps": [
+   "gst-plugins-bad-libs",
+   "aom",
+   "bzip2",
+   "cairo",
+   "chromaprint",
+   "curl",
+   "faad2",
+   "faac",
+   "fdk-aac",
+   "fluidsynth",
+   "gsm",
+   "imath",
+   "lcms2",
+   "libass",
+   "libbs2b",
+   "libdca",
+   "libdvdnav",
+   "libdvdread",
+   "libexif",
+   "libgme",
+   "libjpeg",
+   "liblc3",
+   "libmodplug",
+   "libmpeg2",
+   "librsvg",
+   "libsndfile",
+   "libsrtp",
+   "libssh2",
+   "libwebp",
+   "libxml2",
+   "libmicrodns",
+   "libmpcdec",
+   "libde265",
+   "libva",
+   "libopenmpt",
+   "sbc",
+   "nettle",
+   "openal",
+   "openexr",
+   "openh264",
+   "openjpeg2",
+   "openssl",
+   "opus",
+   "orc",
+   "pango",
+   "rtmpdump",
+   "soundtouch",
+   "spandsp",
+   "srt",
+   "svt-av1",
+   "svt-jpeg-xs",
+   "vo-amrwbenc",
+   "webrtc-audio-processing-1",
+   "x265",
+   "zbar",
+   "vmaf"
+  ]
+ },
+ {
+  "name": "gst-plugins-bad-libs",
+  "file": "mingw-w64-ucrt-x86_64-gst-plugins-bad-libs-1.28.10-2-any.pkg.tar.zst",
+  "sha": "19eb56b990480862137d42c1c960148d4155251f13b9806384be5aa0812f7560",
+  "size": 2502776,
+  "deps": [
+   "gst-plugins-base",
+   "vulkan-loader",
+   "directx-headers",
+   "directxmath",
+   "libnice",
+   "libva"
+  ]
+ },
+ {
+  "name": "orc",
+  "file": "mingw-w64-ucrt-x86_64-orc-0.4.44-1-any.pkg.tar.zst",
+  "sha": "f333a8207fbec0178e34d6293e412015c7450e3e73dfa1627279cd922f5d622f",
+  "size": 255963,
+  "deps": []
+ },
+ {
+  "name": "graphene",
+  "file": "mingw-w64-ucrt-x86_64-graphene-1.10.8-3-any.pkg.tar.zst",
+  "sha": "4ae49208acf49de84f2abbe9555c2d22f51ab52c1509f5ac8bb5ce7fcaf07d57",
+  "size": 223025,
+  "deps": [
+   "glib2"
+  ]
+ },
+ {
+  "name": "gst-libav",
+  "file": "mingw-w64-ucrt-x86_64-gst-libav-1.28.10-1-any.pkg.tar.zst",
+  "sha": "868cb9100d16d839c00c4655cafdc5f28300f1e0aae237ef6c5ef06f479e9fd9",
+  "size": 160830,
+  "deps": [
+   "glib2",
+   "gst-plugins-base",
+   "ffmpeg"
+  ]
+ },
+ {
+  "name": "ffmpeg",
+  "file": "mingw-w64-ucrt-x86_64-ffmpeg-9.1-3-any.pkg.tar.zst",
+  "sha": "bab3d20a1fe44f160fc6bf270e393c71857f486b7b341b3398003a5c8e781df5",
+  "size": 34304597,
+  "deps": [
+   "aom",
+   "bzip2",
+   "dav1d",
+   "fontconfig",
+   "freetype",
+   "frei0r-plugins",
+   "fribidi",
+   "ggml",
+   "whisper.cpp",
+   "gmp",
+   "gnutls",
+   "gsm",
+   "harfbuzz",
+   "lame",
+   "libass",
+   "libbluray",
+   "libcaca",
+   "libexif",
+   "libgme",
+   "libiconv",
+   "libjxl",
+   "liblc3",
+   "libmodplug",
+   "libplacebo",
+   "librsvg",
+   "libsoxr",
+   "libssh",
+   "libtheora",
+   "libva",
+   "libvorbis",
+   "libvpl",
+   "libvpx",
+   "libwebp",
+   "libx264",
+   "libxml2",
+   "openal",
+   "opencore-amr",
+   "openjpeg2",
+   "opus",
+   "rav1e",
+   "rtmpdump",
+   "sdl2",
+   "speex",
+   "srt",
+   "svt-av1",
+   "vid.stab",
+   "vulkan",
+   "x265",
+   "xvidcore",
+   "zimg",
+   "zlib",
+   "zvbi"
+  ]
+ },
+ {
+  "name": "aom",
+  "file": "mingw-w64-ucrt-x86_64-aom-3.15.3-1-any.pkg.tar.zst",
+  "sha": "0fcdc93058a9b937e4f4faa0d6b03aa901c2ef568f5bb68ed88bd9c05a7a33f7",
+  "size": 3800930,
+  "deps": [
+   "cc-libs",
+   "libwinpthread"
+  ]
+ },
+ {
+  "name": "cairo",
+  "file": "mingw-w64-ucrt-x86_64-cairo-1.18.6-2-any.pkg.tar.zst",
+  "sha": "021c0a4d1df463d08d0cac170818a7cbaccaa5b09ac6edc7948e461cb5a46e85",
+  "size": 893167,
+  "deps": [
+   "cc-libs",
+   "freetype",
+   "fontconfig",
+   "gettext-runtime",
+   "glib2",
+   "libpng",
+   "lzo2",
+   "pixman",
+   "zlib"
+  ]
+ },
+ {
+  "name": "freetype",
+  "file": "mingw-w64-ucrt-x86_64-freetype-2.15.0-1-any.pkg.tar.zst",
+  "sha": "a9a691f71d1a553099c54ca666e611abfb2b4ff08dae24f2a5af72e22a7e5feb",
+  "size": 640235,
+  "deps": [
+   "cc-libs",
+   "brotli",
+   "bzip2",
+   "libpng",
+   "zlib",
+   "harfbuzz"
+  ]
+ },
+ {
+  "name": "libpng",
+  "file": "mingw-w64-ucrt-x86_64-libpng-1.6.59-2-any.pkg.tar.zst",
+  "sha": "6cc296f5029220e1a226c4bc50294212b20ab8fcabeb00b5a002667f4a882edc",
+  "size": 401066,
+  "deps": [
+   "zlib"
+  ]
+ },
+ {
+  "name": "harfbuzz",
+  "file": "mingw-w64-ucrt-x86_64-harfbuzz-15.2.0-3-any.pkg.tar.zst",
+  "sha": "0d6a8f5154759e8f16c2ab7ec1b45905459d12a73a14db3ccdf23e21b4a7117f",
+  "size": 5888693,
+  "deps": [
+   "cc-libs",
+   "freetype",
+   "glib2",
+   "graphite2",
+   "libpng",
+   "zlib"
+  ]
+ },
+ {
+  "name": "graphite2",
+  "file": "mingw-w64-ucrt-x86_64-graphite2-1.3.15-1-any.pkg.tar.zst",
+  "sha": "34ca1f88bff10ef182a6b1c8e5622d5029f13b05748e361af13b552b422ea849",
+  "size": 152553,
+  "deps": [
+   "cc-libs"
+  ]
+ },
+ {
+  "name": "fontconfig",
+  "file": "mingw-w64-ucrt-x86_64-fontconfig-2.18.4-1-any.pkg.tar.zst",
+  "sha": "27e97626d0c9198f4967a8256c98f3ed4f46ec82956dc671cbc2c1de631e45de",
+  "size": 301262,
+  "deps": [
+   "cc-libs",
+   "expat",
+   "freetype"
+  ]
+ },
+ {
+  "name": "lzo2",
+  "file": "mingw-w64-ucrt-x86_64-lzo2-2.10-3-any.pkg.tar.zst",
+  "sha": "717c8065996bea51543518a0d3ab46837bf9a990c41886348bd2fa9484ea23f3",
+  "size": 102253,
+  "deps": []
+ },
+ {
+  "name": "pixman",
+  "file": "mingw-w64-ucrt-x86_64-pixman-0.46.4-3-any.pkg.tar.zst",
+  "sha": "4c01b986563d2b5f7ad6fcec2d0ec9915d2f242ddac5eacddc19971964241cc5",
+  "size": 356199,
+  "deps": [
+   "cc-libs"
+  ]
+ },
+ {
+  "name": "dav1d",
+  "file": "mingw-w64-ucrt-x86_64-dav1d-1.5.5-1-any.pkg.tar.zst",
+  "sha": "9c52b6d0beb6f1b82107be11d7f98be5b8132b00c787949eba59d5cddc415b84",
+  "size": 902194,
+  "deps": []
+ },
+ {
+  "name": "gsm",
+  "file": "mingw-w64-ucrt-x86_64-gsm-1.0.24-1-any.pkg.tar.zst",
+  "sha": "13a27cb11190c7c7c75fa9d1b227bad9044c70a2430ea87931773daca32a13b1",
+  "size": 68289,
+  "deps": []
+ },
+ {
+  "name": "libjxl",
+  "file": "mingw-w64-ucrt-x86_64-libjxl-0.13.0-1-any.pkg.tar.zst",
+  "sha": "85c7c2d81b153a3219072cca8a9fd331a0829a8ecc15b891df995460d4e4ffee",
+  "size": 2677982,
+  "deps": [
+   "brotli",
+   "cc-libs",
+   "giflib",
+   "highway",
+   "lcms2",
+   "libjpeg-turbo",
+   "libpng",
+   "libwinpthread",
+   "openexr"
+  ]
+ },
+ {
+  "name": "giflib",
+  "file": "mingw-w64-ucrt-x86_64-giflib-6.1.3-2-any.pkg.tar.zst",
+  "sha": "13454826342505ddff8f38e2646bb1ce70ad3356778a8a0142815e6e4ac2ec4e",
+  "size": 115045,
+  "deps": []
+ },
+ {
+  "name": "highway",
+  "file": "mingw-w64-ucrt-x86_64-highway-1.4.0-3-any.pkg.tar.zst",
+  "sha": "4d2ed7c528c2323e1bf05921963181412b7a33eee1cde798fdd7e613f59b2ab3",
+  "size": 1578590,
+  "deps": [
+   "cc-libs"
+  ]
+ },
+ {
+  "name": "lcms2",
+  "file": "mingw-w64-ucrt-x86_64-lcms2-2.20-1-any.pkg.tar.zst",
+  "sha": "4e1d12047e72c63832f2b50c2fc87c7ec9d2e5a8bd40ce6e820ccbeedf2e7b8f",
+  "size": 400105,
+  "deps": [
+   "libjpeg-turbo",
+   "libtiff"
+  ]
+ },
+ {
+  "name": "libjpeg-turbo",
+  "file": "mingw-w64-ucrt-x86_64-libjpeg-turbo-3.2.2-1-any.pkg.tar.zst",
+  "sha": "9506260ab33fe5dcee87ae6832d8308f5978863ca968a2fdc6f8c5ceec434953",
+  "size": 1363440,
+  "deps": [
+   "cc-libs"
+  ]
+ },
+ {
+  "name": "libtiff",
+  "file": "mingw-w64-ucrt-x86_64-libtiff-4.7.2-2-any.pkg.tar.zst",
+  "sha": "258e08a91e6b1703d41730ffe6080c2a40968fe90896b45716c1b41042775076",
+  "size": 709209,
+  "deps": [
+   "cc-libs",
+   "jbigkit",
+   "lerc",
+   "libjpeg-turbo",
+   "libdeflate",
+   "libwebp",
+   "xz",
+   "zlib",
+   "zstd"
+  ]
+ },
+ {
+  "name": "jbigkit",
+  "file": "mingw-w64-ucrt-x86_64-jbigkit-2.2-1-any.pkg.tar.zst",
+  "sha": "19cca297cc393036972d6cef1c42e63271241a3334df4e573c980f05b2a825ad",
+  "size": 122602,
+  "deps": []
+ },
+ {
+  "name": "lerc",
+  "file": "mingw-w64-ucrt-x86_64-lerc-4.3.1-1-any.pkg.tar.zst",
+  "sha": "80336f65b73bf6eaa3e84581dc1ddfce8b6bdba2f53031c128bb764501bf9ed0",
+  "size": 376388,
+  "deps": [
+   "cc-libs"
+  ]
+ },
+ {
+  "name": "libdeflate",
+  "file": "mingw-w64-ucrt-x86_64-libdeflate-1.27-1-any.pkg.tar.zst",
+  "sha": "eb22af2c0fa5c4873073fbc5f3741cc153a494d9e39fbadf33f0d8983f69bbe4",
+  "size": 98620,
+  "deps": []
+ },
+ {
+  "name": "libwebp",
+  "file": "mingw-w64-ucrt-x86_64-libwebp-1.6.0-1-any.pkg.tar.zst",
+  "sha": "34ff8396c403d484c8777ad49ad0fc06dfb94fadf6f14bcf84d50c45bc6fd17e",
+  "size": 623411,
+  "deps": [
+   "giflib",
+   "libjpeg-turbo",
+   "libpng",
+   "libtiff"
+  ]
+ },
+ {
+  "name": "liblc3",
+  "file": "mingw-w64-ucrt-x86_64-liblc3-1.1.3-1-any.pkg.tar.zst",
+  "sha": "e97b0b2f9d7b9e5452f883e01cbad504624f4fb036fe889ddd3ba6cec254c5aa",
+  "size": 119705,
+  "deps": []
+ },
+ {
+  "name": "lame",
+  "file": "mingw-w64-ucrt-x86_64-lame-4.1-1-any.pkg.tar.zst",
+  "sha": "62680c16fdcc8f1498551c9fca8996852de020af3e6294ee291781214a9520c0",
+  "size": 421519,
+  "deps": [
+   "libiconv",
+   "mpg123"
+  ]
+ },
+ {
+  "name": "mpg123",
+  "file": "mingw-w64-ucrt-x86_64-mpg123-1.34.1-1-any.pkg.tar.zst",
+  "sha": "1525d88d026995ca728e402e44077ed44617cc67d3234f56e81993ccd0401571",
+  "size": 710859,
+  "deps": [
+   "cc-libs"
+  ]
+ },
+ {
+  "name": "opencore-amr",
+  "file": "mingw-w64-ucrt-x86_64-opencore-amr-0.1.6-1-any.pkg.tar.zst",
+  "sha": "65c6b5a2795ff12fd1839fa52b59785210ca1c2154fcbb73d7ea39767ea11fc4",
+  "size": 174483,
+  "deps": []
+ },
+ {
+  "name": "openjpeg2",
+  "file": "mingw-w64-ucrt-x86_64-openjpeg2-2.5.4-2-any.pkg.tar.zst",
+  "sha": "2a4c148052b6f8e47abe5e98b29fd8942e2e3c17722ff00f172b1630897a10b9",
+  "size": 454223,
+  "deps": [
+   "cc-libs",
+   "lcms2",
+   "libtiff",
+   "libpng",
+   "zlib"
+  ]
+ },
+ {
+  "name": "opus",
+  "file": "mingw-w64-ucrt-x86_64-opus-1.6.1-2-any.pkg.tar.zst",
+  "sha": "bb114bcf26225f50f874497ebfd6b8224fff2a20bda3f8ee45cd07ce5f02657b",
+  "size": 344930,
+  "deps": []
+ },
+ {
+  "name": "rav1e",
+  "file": "mingw-w64-ucrt-x86_64-rav1e-0.8.1-1-any.pkg.tar.zst",
+  "sha": "00a03a734f96f66405ad79bae2ffb1c5cf2b050ef90a4ffa508ddbfdb64c0fb1",
+  "size": 2450140,
+  "deps": []
+ },
+ {
+  "name": "librsvg",
+  "file": "mingw-w64-ucrt-x86_64-librsvg-2.63.5-1-any.pkg.tar.zst",
+  "sha": "c8c9555e4d8d5b9a98eb95e16215f7f51700b3fa7ace2657462cc3e3ff188765",
+  "size": 54353204,
+  "deps": [
+   "cairo",
+   "gdk-pixbuf2",
+   "libxml2",
+   "pango"
+  ]
+ },
+ {
+  "name": "gdk-pixbuf2",
+  "file": "mingw-w64-ucrt-x86_64-gdk-pixbuf2-2.44.8-2-any.pkg.tar.zst",
+  "sha": "a89691022c3ffc33c426b9756eb51c9cc63ed4b3a687138c3cf8eb764dfc3286",
+  "size": 1082985,
+  "deps": [
+   "gettext-runtime",
+   "glib2",
+   "libjpeg-turbo",
+   "libpng",
+   "libtiff"
+  ]
+ },
+ {
+  "name": "libxml2",
+  "file": "mingw-w64-ucrt-x86_64-libxml2-2.15.4-3-any.pkg.tar.zst",
+  "sha": "e774c85139c004ce9b4085474d6b3450526c718d2e8c555a87e47adc11f376b1",
+  "size": 1003188,
+  "deps": [
+   "libiconv",
+   "zlib"
+  ]
+ },
+ {
+  "name": "pango",
+  "file": "mingw-w64-ucrt-x86_64-pango-1.59.0-1-any.pkg.tar.zst",
+  "sha": "28358ded1df195f4c9838f4be0de12a5762299709a97c5850b160399899316ed",
+  "size": 966422,
+  "deps": [
+   "cairo",
+   "fontconfig",
+   "freetype",
+   "fribidi",
+   "glib2",
+   "harfbuzz",
+   "libthai"
+  ]
+ },
+ {
+  "name": "fribidi",
+  "file": "mingw-w64-ucrt-x86_64-fribidi-1.0.18-1-any.pkg.tar.zst",
+  "sha": "4837d3626349c617aaa2db3d116f9b7ea208b11644f507a6a83eab36bb3ac920",
+  "size": 85961,
+  "deps": []
+ },
+ {
+  "name": "libthai",
+  "file": "mingw-w64-ucrt-x86_64-libthai-0.1.30-1-any.pkg.tar.zst",
+  "sha": "c90ebbca3e7b4c34f4b3ffa501ba8d00cdaf6340cff7db3c46d79d5e01ef207c",
+  "size": 214246,
+  "deps": [
+   "libdatrie"
+  ]
+ },
+ {
+  "name": "libdatrie",
+  "file": "mingw-w64-ucrt-x86_64-libdatrie-0.2.14-1-any.pkg.tar.zst",
+  "sha": "ea92777801ad325278193a362967540752ae37035016df2f6bcee2d89928a195",
+  "size": 80929,
+  "deps": [
+   "libiconv"
+  ]
+ },
+ {
+  "name": "speex",
+  "file": "mingw-w64-ucrt-x86_64-speex-1.2.1-1-any.pkg.tar.zst",
+  "sha": "bed78c12555879a6463a6585b01fea72746143c0e98d7015ae99b8e9bb8daba4",
+  "size": 542036,
+  "deps": [
+   "libogg",
+   "speexdsp"
+  ]
+ },
+ {
+  "name": "libogg",
+  "file": "mingw-w64-ucrt-x86_64-libogg-1.3.6-1-any.pkg.tar.zst",
+  "sha": "110a34239e8f122da15e041b2601e2f3c6d4c909d738bdf978700601e0f64449",
+  "size": 216262,
+  "deps": []
+ },
+ {
+  "name": "speexdsp",
+  "file": "mingw-w64-ucrt-x86_64-speexdsp-1.2.1-2-any.pkg.tar.zst",
+  "sha": "397f3e3b7922cc7016c965ba42a67c22372ab8e0c4c144eddd26092a562acbf8",
+  "size": 487391,
+  "deps": []
+ },
+ {
+  "name": "svt-av1",
+  "file": "mingw-w64-ucrt-x86_64-svt-av1-4.3.1-1-any.pkg.tar.zst",
+  "sha": "ee06ad6b0d5bd4539ed7404fb2adb307e8323e50cb2387d33bb394268945335d",
+  "size": 7328491,
+  "deps": []
+ },
+ {
+  "name": "libtheora",
+  "file": "mingw-w64-ucrt-x86_64-libtheora-1.2.0-2-any.pkg.tar.zst",
+  "sha": "c02d4c2dd88103e1689e4b873b1d1b0f8550378717dcee1a6044f9986b8f99a5",
+  "size": 351062,
+  "deps": [
+   "libpng",
+   "libogg",
+   "libvorbis"
+  ]
+ },
+ {
+  "name": "libvorbis",
+  "file": "mingw-w64-ucrt-x86_64-libvorbis-1.3.7-3-any.pkg.tar.zst",
+  "sha": "d013d2c7489b175299f9ea8bd9b70cf456337943b0f13e6eb470beb6c3fc251f",
+  "size": 367465,
+  "deps": [
+   "libogg"
+  ]
+ },
+ {
+  "name": "libva",
+  "file": "mingw-w64-ucrt-x86_64-libva-2.24.1-1-any.pkg.tar.zst",
+  "sha": "bd3c2aabe37534f17aaa11a5d846034b56b6890767abcbfb2e8c3fd9153a1a6f",
+  "size": 246531,
+  "deps": []
+ },
+ {
+  "name": "libvpl",
+  "file": "mingw-w64-ucrt-x86_64-libvpl-2.17.0-1-any.pkg.tar.zst",
+  "sha": "ae9c80f22fa62e533fbef09d4650e1152588e905b9a42b8f7ae4a2c12c27ae77",
+  "size": 378143,
+  "deps": [
+   "cc-libs"
+  ]
+ },
+ {
+  "name": "libvpx",
+  "file": "mingw-w64-ucrt-x86_64-libvpx-1.17.0-1-any.pkg.tar.zst",
+  "sha": "8ff6919dbb88ea26ce28d22fd81d6f0d6e200cf56a4dd81ffc2d33124fe98024",
+  "size": 1625301,
+  "deps": [
+   "libwinpthread"
+  ]
+ },
+ {
+  "name": "libx264",
+  "file": "mingw-w64-ucrt-x86_64-libx264-0.165.r3222.b35605a-3-any.pkg.tar.zst",
+  "sha": "10d3817153fc05832643ebc5da9aec940b4ae2d9dadb6643ac3c282985880434",
+  "size": 819270,
+  "deps": []
+ },
+ {
+  "name": "x265",
+  "file": "mingw-w64-ucrt-x86_64-x265-4.4-1-any.pkg.tar.zst",
+  "sha": "1ad04233ceaed4d46a4047ad0c81ea06bf4016ad487f6c3a3e39c60f18ba3721",
+  "size": 13212307,
+  "deps": [
+   "cc-libs"
+  ]
+ },
+ {
+  "name": "xvidcore",
+  "file": "mingw-w64-ucrt-x86_64-xvidcore-1.3.7-5-any.pkg.tar.zst",
+  "sha": "4aa825b97f073dafc328e0c1f6e7d2574b42dc0c0e91eb71f908ded6926a1284",
+  "size": 332115,
+  "deps": []
+ },
+ {
+  "name": "zvbi",
+  "file": "mingw-w64-ucrt-x86_64-zvbi-0.2.46-1-any.pkg.tar.zst",
+  "sha": "310c6ca10acdb65f0ac974216a0476b29ae97e2ed138128ca17bea1263263f7e",
+  "size": 325424,
+  "deps": [
+   "gettext-runtime",
+   "libiconv",
+   "libpng",
+   "libwinpthread"
+  ]
+ },
+ {
+  "name": "libsoxr",
+  "file": "mingw-w64-ucrt-x86_64-libsoxr-0.1.3-6-any.pkg.tar.zst",
+  "sha": "29ace511f4ca8c2f58a218837478eb15b99246690849ef8e6d679cc7fc70fe69",
+  "size": 189690,
+  "deps": [
+   "omp"
+  ]
+ },
+ {
+  "name": "libass",
+  "file": "mingw-w64-ucrt-x86_64-libass-0.17.5-1-any.pkg.tar.zst",
+  "sha": "4385fd47a77784478878f0f03f2d9afa59a5ac71facb7cad1dfe19c555e75762",
+  "size": 212411,
+  "deps": [
+   "fribidi",
+   "fontconfig",
+   "freetype",
+   "libunibreak",
+   "libiconv",
+   "harfbuzz"
+  ]
+ },
+ {
+  "name": "libunibreak",
+  "file": "mingw-w64-ucrt-x86_64-libunibreak-7.0-1-any.pkg.tar.zst",
+  "sha": "de657828b41248a2fd67fa6e8348402a61ef130b0444f1f006c6545c43ad86d8",
+  "size": 36294,
+  "deps": []
+ },
+ {
+  "name": "ggml",
+  "file": "mingw-w64-ucrt-x86_64-ggml-1.3.0-1-any.pkg.tar.zst",
+  "sha": "17681989183522d56f81045e43dfee75f35705c005b00e11af2a8088890b3a79",
+  "size": 7246334,
+  "deps": [
+   "cc-libs",
+   "openblas",
+   "omp",
+   "opencl-icd",
+   "shaderc",
+   "spirv-tools",
+   "vulkan-loader"
+  ]
+ },
+ {
+  "name": "libplacebo",
+  "file": "mingw-w64-ucrt-x86_64-libplacebo-7.387.0-1-any.pkg.tar.zst",
+  "sha": "e30ab96249a06a18012d93b88318fe0ddb04e815fda0310bcf3d5dc0f4ba0131",
+  "size": 814935,
+  "deps": [
+   "lcms2",
+   "libdovi",
+   "shaderc",
+   "spirv-cross",
+   "vulkan"
+  ]
+ },
+ {
+  "name": "libdovi",
+  "file": "mingw-w64-ucrt-x86_64-libdovi-3.4.0-1-any.pkg.tar.zst",
+  "sha": "fd683eb03572f56db2cbdf0ffc2131bb93a21a0edbbda44862e3ef7eb98ebf00",
+  "size": 2094197,
+  "deps": []
+ },
+ {
+  "name": "spirv-cross",
+  "file": "mingw-w64-ucrt-x86_64-spirv-cross-1~1.4.370.0-1-any.pkg.tar.zst",
+  "sha": "bccfe270317f6be77c5975362258bcd74c46c975a7a62dc8e99393b4430c47dd",
+  "size": 4600953,
+  "deps": [
+   "cc-libs"
+  ]
+ },
+ {
+  "name": "vid.stab",
+  "file": "mingw-w64-ucrt-x86_64-vid.stab-1.1.2-1-any.pkg.tar.zst",
+  "sha": "fc41ab627a97fe11dd53ccfd3feea9e0cd859f59c11aec929d13d1f84393ed06",
+  "size": 105135,
+  "deps": [
+   "cc-libs",
+   "omp"
+  ]
+ },
+ {
+  "name": "whisper.cpp",
+  "file": "mingw-w64-ucrt-x86_64-whisper.cpp-1~1.9.6.r305.gc331e9ca3-1-any.pkg.tar.zst",
+  "sha": "447fe0376dac1e398a42cbaf29428546cb86bfe76316e5661b541593a2186c1e",
+  "size": 1592946,
+  "deps": [
+   "cc-libs",
+   "ggml",
+   "sdl2"
+  ]
+ },
+ {
+  "name": "zimg",
+  "file": "mingw-w64-ucrt-x86_64-zimg-3.0.6-3-any.pkg.tar.zst",
+  "sha": "add647f0b898696b7369098a0779e6df4499de20080b6888ada565ac987cef26",
+  "size": 359421,
+  "deps": [
+   "cc-libs",
+   "libwinpthread"
+  ]
+ },
+ {
+  "name": "libbluray",
+  "file": "mingw-w64-ucrt-x86_64-libbluray-1.5.0-1-any.pkg.tar.zst",
+  "sha": "1713a92076608db29c6d67dab95da04150d671dbdddf010ed9ee90049bd2e2ed",
+  "size": 337157,
+  "deps": [
+   "libxml2",
+   "freetype"
+  ]
+ },
+ {
+  "name": "libgme",
+  "file": "mingw-w64-ucrt-x86_64-libgme-0.6.6-1-any.pkg.tar.zst",
+  "sha": "79203e019c0a65f0672dc8104d28aad9e900eb5212eae0f4a2b3eaa043f12c55",
+  "size": 266177,
+  "deps": [
+   "cc-libs",
+   "zlib"
+  ]
+ },
+ {
+  "name": "libmodplug",
+  "file": "mingw-w64-ucrt-x86_64-libmodplug-0.8.9.2-1-any.pkg.tar.zst",
+  "sha": "216f8bae02098c2ed6f9ce8cb63bc2e2cccc0ee0dc676c778649975f656e6372",
+  "size": 252739,
+  "deps": [
+   "cc-libs"
+  ]
+ },
+ {
+  "name": "rtmpdump",
+  "file": "mingw-w64-ucrt-x86_64-rtmpdump-2.6-2-any.pkg.tar.zst",
+  "sha": "a62df12a96f6a7c5945bd2e3c437af6c04503475e897d437e772ff153fe4acba",
+  "size": 129306,
+  "deps": [
+   "cc-libs",
+   "gmp",
+   "gnutls",
+   "nettle",
+   "zlib"
+  ]
+ },
+ {
+  "name": "srt",
+  "file": "mingw-w64-ucrt-x86_64-srt-1.5.7-2-any.pkg.tar.zst",
+  "sha": "92ebd6aa062f7285f23435b8fd0607e6d6e18a5e807327a18aba1fc4fd8df46d",
+  "size": 796157,
+  "deps": [
+   "cc-libs",
+   "libwinpthread",
+   "openssl"
+  ]
+ },
+ {
+  "name": "libssh",
+  "file": "mingw-w64-ucrt-x86_64-libssh-0.12.2-2-any.pkg.tar.zst",
+  "sha": "94792281ae1291582ad84e39a6c67eae1982ba8e46012af6ddaeeb4f67bf2e0e",
+  "size": 421646,
+  "deps": [
+   "openssl",
+   "zlib",
+   "libwinpthread"
+  ]
+ },
+ {
+  "name": "libgomp",
+  "file": "mingw-w64-ucrt-x86_64-libgomp-16.2.0-8-any.pkg.tar.zst",
+  "sha": "6b0b0fd93348bdfcb2d297599751c9f196fe620d95bfb784f7b45d4168fc9a3b",
+  "size": 367010,
+  "deps": [
+   "libwinpthread"
+  ]
+ },
+ {
+  "name": "sdl2-compat",
+  "file": "mingw-w64-ucrt-x86_64-sdl2-compat-2.32.76-1-any.pkg.tar.zst",
+  "sha": "680a43d259d4415856ea6798104d3da511038d34ff52dfafb09119882a4927f0",
+  "size": 2866088,
+  "deps": [
+   "sdl3"
+  ]
+ },
+ {
+  "name": "sdl3",
+  "file": "mingw-w64-ucrt-x86_64-sdl3-3.4.22-1-any.pkg.tar.zst",
+  "sha": "88f52d2cee6fd5aaa91a3389ba974e0fe089005d5f8bd36867997ca59f1cfa81",
+  "size": 2498338,
+  "deps": [
+   "libiconv",
+   "vulkan"
+  ]
+ },
+ {
+  "name": "shaderc",
+  "file": "mingw-w64-ucrt-x86_64-shaderc-2026.5-1-any.pkg.tar.zst",
+  "sha": "44a4d187c4bc5040ab69e0750af53acf620ea783b71d67bf7d720d590bbc1979",
+  "size": 8027666,
+  "deps": [
+   "cc-libs",
+   "glslang",
+   "spirv-tools"
+  ]
+ }
+]

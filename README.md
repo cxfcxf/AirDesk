@@ -1,0 +1,66 @@
+# AirDesk
+
+AirDesk turns a Windows PC into an AirPlay receiver. Mirror an iPad or iPhone to a resizable window, play audio through the PC, and switch to full screen without reconnecting.
+
+- Move the pointer over the video to show the full-screen button. It hides when you move away or stop moving.
+- Press **F11** or **Alt+Enter** to toggle full screen, or **Esc** to return to a window.
+- AirDesk keeps Windows awake during playback and releases the request when streaming ends.
+- Built-in mDNS discovery works without a separate Bonjour installation.
+
+**Use a trusted network.** AirDesk accepts connections without a password. Any device that can reach the receiver can start a stream. Stop the receiver when you finish.
+
+## Build on Windows
+
+This repository contains source code and build scripts. Build the app locally on x64 Windows. The build has been tested on Windows 11.
+
+You need PowerShell 7, Node.js, the Windows .NET Framework 4.x compiler and WPF assemblies, `curl.exe`, and a version of `tar.exe` that supports Zstandard. The Windows 11 tools used for development include the compiler at `%WINDIR%\Microsoft.NET\Framework64\v4.0.30319\csc.exe`. Run `tar.exe --version` to check for `libzstd`.
+
+From PowerShell 7, run
+
+```powershell
+git clone https://github.com/cxfcxf/AirDesk.git
+Set-Location AirDesk
+.\build\Rebuild.ps1
+.\app\AirDesk.exe
+```
+
+The first build downloads about 370 MB of source and dependencies and needs roughly 2.5 GB of free space. It verifies SHA-256 hashes, extracts a local MSYS2 UCRT64 toolchain, builds the receiver, and collects the runtime DLLs and media plugins. It does not install a system service. Keep `app\engine` beside `app\AirDesk.exe`.
+
+After changing only the Windows interface, close AirDesk and run `.\Build.ps1` to recompile the controller. For native receiver changes, edit `build/integrate.cjs` and rerun the full build. That script applies the AirDesk changes to the pinned upstream source.
+
+## Connect an iPad or iPhone
+
+1. Connect both devices to the same trusted local network.
+2. Open AirDesk, choose a receiver name, and select **Start receiver**.
+3. On the iPad or iPhone, open **Control Center** and tap **Screen Mirroring** (two overlapping rectangles).
+4. Select your receiver. To disconnect, open Screen Mirroring again and tap **Stop Mirroring**.
+
+If you hear audio without a picture, check that you used Screen Mirroring. The audio output picker can start an audio-only session. Protected video may appear black. The mirrored picture keeps the source device's aspect ratio.
+
+## Network access
+
+With **Allow local devices while receiving** enabled, Windows asks for administrator approval for a PowerShell helper. The helper limits its temporary inbound rule to the receiver executable, the selected Private network adapter, and IPv4 devices on the local subnet. The controller runs without elevation.
+
+**Stop receiver** removes the rule. Starting again in the same session restores it without another prompt on the same adapter. Closing AirDesk ends the helper. Uncheck the option before starting if you manage the firewall yourself. Existing firewall rules still apply.
+
+If the receiver is missing, check the network profile and the adapter shown in AirDesk. Guest Wi-Fi, client isolation, and VPNs can interfere with discovery. Stop and restart the receiver after changing networks.
+
+Settings and the GStreamer plugin cache are stored in `%LOCALAPPDATA%\AirDesk`. If that location is unavailable, AirDesk tries `app\data` and can run without saving settings.
+
+## Tests
+
+Run these commands from the repository root after building.
+
+| Command | What it checks |
+| --- | --- |
+| `.\build\Test.ps1` | Windows display and sleep requests during simulated stream transitions, failure, and shutdown |
+| `.\build\Test.ps1 -Video` | Also shows a blank Direct3D video window and tests full-screen switching |
+| `.\build\Test.ps1 -Discovery` | Also briefly starts a password-free test receiver and checks its local Wi-Fi advertisement and AirPlay information response |
+
+Run the discovery test only on a trusted Wi-Fi network. A physical device is needed to verify live mirroring end to end.
+
+## Credits and license
+
+The Windows controller and AirDesk modifications are licensed under the [GNU GPL v3](LICENSE). The receiver is built from [UxPlay 1.74 experimental](https://github.com/FDH2/UxPlay/tree/026f9ba0a59d41002958e32f594c50d4be12c687). AirDesk adds stream status events, shutdown handling, network adapter selection, and a Windows discovery shutdown fix.
+
+The build uses [MSYS2](https://www.msys2.org/), [GStreamer](https://gstreamer.freedesktop.org/), and [FFmpeg](https://ffmpeg.org/). Third-party components retain their respective licenses. The package versions and hashes are in [build/locked.json](build/locked.json).

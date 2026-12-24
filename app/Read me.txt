@@ -1,0 +1,40 @@
+AirDesk for Windows x64
+=======================
+
+Keep AirDesk.exe and the engine folder together. Open AirDesk.exe, then select
+Start receiver. The optional "Allow local devices" setting asks for Windows
+administrator approval once per AirDesk session. It runs a PowerShell helper
+that allows local IPv4 devices to reach uxplay.exe only on the selected
+Private network adapter. Stop removes the temporary rule. Start restores it.
+Closing AirDesk removes the rule and ends the helper. If your firewall is
+already set up, you can uncheck this option before starting.
+
+Use a trusted Wi-Fi network shared with your iPad. On the iPad, swipe down
+from the top right for Control Center. Tap Screen Mirroring and choose AirDesk.
+No password is required. Any device that can reach AirDesk can connect.
+Stop the receiver when you are finished.
+
+Move the mouse over the video to show the full-screen button in the upper
+right corner. The button disappears after 1.7 seconds without movement or
+when the mouse leaves the video. F11 and Alt+Enter toggle full screen in
+the video window. Esc returns to windowed mode. Each new video window
+starts in windowed mode. The picture keeps the
+iPad's aspect ratio, so black bars may remain on widescreen displays.
+
+During mirroring or audio playback, AirDesk requests that Windows keep the
+display and PC awake. When streaming stops, normal idle timers apply again.
+Leaving the receiver ready for connections does not keep the screen awake.
+
+To disconnect, tap Stop Mirroring on the iPad. Click Stop receiver or close
+AirDesk to stop listening. Stop before changing the receiver name or sound.
+
+If the iPad cannot find the PC, check that guest isolation, a VPN or the
+firewall is not blocking local discovery. Restart the receiver after changing
+networks. No port forwarding is needed. Incoming connections can reach
+the receiver on any adapter allowed by your firewall. Use trusted networks.
+DRM-protected video can appear black.
+
+No installation or service is required. Settings and a media plugin cache are
+stored in %LOCALAPPDATA%\AirDesk. If Windows blocks that folder, AirDesk
+tries the data folder beside the app. If neither is writable, AirDesk still
+runs but preferences are temporary. This unsigned build is for personal use.

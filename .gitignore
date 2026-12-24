@@ -1,0 +1,33 @@
+# Local builds and personal settings
+*.exe
+*.dll
+*.zip
+*.msi
+*.pdb
+*.log
+*.bin
+*.tar.gz
+*.zst
+*.obj
+*.user
+*.pfx
+*.pem
+.env*
+.vs/
+settings.txt
+test-cache/
+test-portable/
+/app/*
+!/app/Read me.txt
+
+# Keep only source inputs and tests in the build directory.
+/build/*
+!/build/Rebuild.ps1
+!/build/fetch.ps1
+!/build/Test.ps1
+!/build/locked.json
+!/build/integrate.cjs
+!/build/pack.cjs
+!/build/discovery.cjs
+!/build/PowerTest.cs
+!/build/VideoTest.cs
