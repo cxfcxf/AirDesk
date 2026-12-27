@@ -43,7 +43,7 @@ With **Allow local devices while receiving** enabled, Windows asks for administr
 
 **Stop receiver** removes the rule. Starting again in the same session restores it without another prompt on the same adapter. Closing AirDesk ends the helper. Uncheck the option before starting if you manage the firewall yourself. Existing firewall rules still apply.
 
-If the receiver is missing, check the network profile and the adapter shown in AirDesk. Guest Wi-Fi, client isolation, and VPNs can interfere with discovery. Stop and restart the receiver after changing networks.
+AirDesk sends its discovery announcements through the adapter shown in the window. It repeats them about 1, 3, and 7 seconds after startup so devices can recover from a missed packet. If the receiver is missing, check the network profile and adapter. Guest Wi-Fi, client isolation, and VPNs can interfere with discovery. Stop and restart the receiver after changing networks.
 
 Settings and the GStreamer plugin cache are stored in `%LOCALAPPDATA%\AirDesk`. If that location is unavailable, AirDesk tries `app\data` and can run without saving settings.
 
@@ -55,7 +55,7 @@ Run these commands from the repository root after building.
 | --- | --- |
 | `.\build\Test.ps1` | Windows display and sleep requests during simulated stream transitions, failure, and shutdown |
 | `.\build\Test.ps1 -Video` | Also shows a blank Direct3D video window and tests full-screen switching |
-| `.\build\Test.ps1 -Discovery` | Also briefly starts a password-free test receiver and checks its local Wi-Fi advertisement and AirPlay information response |
+| `.\build\Test.ps1 -Discovery` | Starts a password-free test receiver twice. Checks Wi-Fi announcements before any test query, multicast and direct replies, the current port, and shutdown notices |
 
 Run the discovery test only on a trusted Wi-Fi network. A physical device is needed to verify live mirroring end to end.
 

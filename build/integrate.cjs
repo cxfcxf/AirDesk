@@ -63,4 +63,50 @@ replace('    mdnsd->ipv4_addr = mdns_get_default_ipv4();',`    mdnsd->ipv4_addr 
 const join='    if (thread) {\n        THREAD_JOIN(thread);\n    }';
 replace(join,'');
 replace('    if (fd4 != -1) {\n        CLOSESOCKET(fd4);',join+'\n    if (fd4 != -1) {\n        CLOSESOCKET(fd4);');
+
+// Listening on all addresses let Windows source our announcements from
+// Hyper-V even when IP_MULTICAST_IF selected Wi-Fi. Bind this socket to the
+// same address we join, advertise, and use for the firewall rule.
+replace('    unsigned char ttl = 255;\n    unsigned char loop = 1;',
+        '    DWORD ttl = 255;\n    DWORD loop = 1;');
+replace('    addr.sin_addr.s_addr = htonl(INADDR_ANY);',
+        '    addr.sin_addr.s_addr = iface_addr ? iface_addr : htonl(INADDR_ANY);');
+replace(`        setsockopt(fd, IPPROTO_IP, IP_MULTICAST_IF, (const char *) &iface, sizeof(iface));`,
+        `        if (setsockopt(fd, IPPROTO_IP, IP_MULTICAST_IF, (const char *) &iface, sizeof(iface)) == -1) {
+            int error = SOCKET_GET_ERROR();
+            CLOSESOCKET(fd);
+            return -error;
+        }`);
+// If group membership fails, don't silently join a different interface.
+replace(`        if (iface_addr) {
+            mreq.imr_interface.s_addr = htonl(INADDR_ANY);
+            if (setsockopt(fd, IPPROTO_IP, IP_ADD_MEMBERSHIP,
+                           (const char *) &mreq, sizeof(mreq)) == 0) {
+                return fd;
+            }
+        }
+`, '');
+
+// RFC 6762 section 8.3: repeat the complete initial announcement at
+// increasing intervals. The existing 250 ms select loop owns the timer.
+// No periodic advertisements once this short startup burst finishes.
+replace('    int running;\n    thread_handle_t thread;',
+        '    int running;\n    ULONGLONG announce_at;\n    unsigned int retry_ms;\n    thread_handle_t thread;');
+replace('    mdns_announce_locked(mdnsd, ttl);',
+        `    mdns_announce_locked(mdnsd, ttl);
+    if (ttl && mdnsd->airplay.registered && mdnsd->raop.registered) {
+        mdnsd->retry_ms = 1000;
+        mdnsd->announce_at = GetTickCount64() + mdnsd->retry_ms;
+    }`);
+replace('        running = mdnsd->running;',
+        `        running = mdnsd->running;
+        if (running && mdnsd->announce_at && GetTickCount64() >= mdnsd->announce_at) {
+            mdns_announce_locked(mdnsd, MDNSD_TTL_SERVICE);
+            mdnsd->retry_ms *= 2;
+            mdnsd->announce_at = mdnsd->retry_ms <= 4000 ? GetTickCount64() + mdnsd->retry_ms : 0;
+        }`);
+replace('    mdns_send_service_locked(mdnsd, service, 0, 0, MDNS_FAMILY_IPV4, NULL);',
+        '    mdnsd->announce_at = 0;\n    mdns_send_service_locked(mdnsd, service, 0, 0, MDNS_FAMILY_IPV4, NULL);');
+replace('        mdnsd->running = 0;\n        fd4 = mdnsd->sock_fd4;',
+        '        mdnsd->running = 0;\n        mdnsd->announce_at = 0;\n        fd4 = mdnsd->sock_fd4;');
 fs.writeFileSync(mdns,s);
