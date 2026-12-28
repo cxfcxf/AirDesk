@@ -5,6 +5,7 @@ if(!fs.existsSync('uxplay.cpp.orig'))fs.copyFileSync(file,'uxplay.cpp.orig')
 let s=fs.readFileSync('uxplay.cpp.orig','utf8');
 function replace(old,v){if(!s.includes(old))throw Error(old);s=s.replace(old,v)}
 replace('static GMainLoop *gmainloop = NULL;',String.raw`static GMainLoop *gmainloop = NULL;
+#include "../VideoCursor.h"
 static gint airdesk_video = 0;
 static gint airdesk_audio_until = 0;
 static const char *airdesk_token = getenv("AIRDESK_TOKEN");
@@ -26,6 +27,7 @@ static void airdesk_report_media() {
 }
 static gboolean airdesk_poll(gpointer data) {
     airdesk_report_media();
+    airdesk_poll_cursor(g_atomic_int_get(&airdesk_video) != 0);
     DWORD count = 0;
     if (!PeekNamedPipe(GetStdHandle(STD_INPUT_HANDLE), NULL, 0, NULL, &count, NULL) || count) {
         relaunch_video = false;
@@ -37,6 +39,7 @@ replace('    g_main_loop_run(loop);',`    guint controller = airdesk_token ? g_t
     g_main_loop_run(loop);
     if (controller) {
         g_source_remove(controller);
+        airdesk_poll_cursor(false);
         airdesk_clear_media();
         airdesk_report_media();
     }`)

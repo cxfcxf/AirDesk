@@ -31,3 +31,4 @@ test-portable/
 !/build/discovery.cjs
 !/build/PowerTest.cs
 !/build/VideoTest.cs
+!/build/VideoCursor.h

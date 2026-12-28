@@ -3,6 +3,7 @@
 AirDesk turns a Windows PC into an AirPlay receiver. Mirror an iPad or iPhone to a resizable window, play audio through the PC, and switch to full screen without reconnecting.
 
 - Move the pointer over the video to show the full-screen button. It hides when you move away or stop moving.
+- In full screen, the pointer hides after two seconds of inactivity. Move the mouse to show it again.
 - Press **F11** or **Alt+Enter** to toggle full screen, or **Esc** to return to a window.
 - AirDesk keeps Windows awake during playback and releases the request when streaming ends.
 - Built-in mDNS discovery works without a separate Bonjour installation.
@@ -54,7 +55,7 @@ Run these commands from the repository root after building.
 | Command | What it checks |
 | --- | --- |
 | `.\build\Test.ps1` | Windows display and sleep requests during simulated stream transitions, failure, and shutdown |
-| `.\build\Test.ps1 -Video` | Also shows a blank Direct3D video window and tests full-screen switching |
+| `.\build\Test.ps1 -Video` | Shows a blank Direct3D window, toggles full screen and briefly moves the pointer to test hiding and restoring it. Run on an unlocked desktop and leave the mouse and keyboard idle during the test. |
 | `.\build\Test.ps1 -Discovery` | Starts a password-free test receiver twice. Checks Wi-Fi announcements before any test query, multicast and direct replies, the current port, and shutdown notices |
 
 Run the discovery test only on a trusted Wi-Fi network. A physical device is needed to verify live mirroring end to end.
