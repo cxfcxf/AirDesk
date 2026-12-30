@@ -1,5 +1,5 @@
 #Requires -Version 7.0
-param([switch]$Video, [switch]$Discovery)
+param([switch]$Video, [switch]$Discovery, [switch]$Frames)
 $ErrorActionPreference = 'Stop'
 $fx = "$env:WINDIR\Microsoft.NET\Framework64\v4.0.30319"
 $options = @('/nologo','/platform:x64','/target:exe','/codepage:65001',
@@ -14,6 +14,19 @@ try {
     if ($LASTEXITCODE) { throw 'Power test compilation failed.' }
     .\PowerTest.exe
     if ($LASTEXITCODE) { throw 'Display power test failed.' }
+    if ($Frames) {
+        $env:PATH="$pwd\ucrt64\bin;$savedPath"
+        $env:TMP=$env:TEMP="$pwd"
+        & .\ucrt64\bin\g++.exe -std=c++11 -O2 -static -o PlaybackClockTest.exe PlaybackClockTest.cpp
+        if ($LASTEXITCODE) { throw 'Playback clock test compilation failed.' }
+        $env:PATH=$savedPath
+        .\PlaybackClockTest.exe
+        if ($LASTEXITCODE) { throw 'Playback clock test failed.' }
+        & "$fx\csc.exe" @options /out:FrameTest.exe FrameTest.cs ..\MirrorWindow.cs
+        if ($LASTEXITCODE) { throw 'Frame timing test compilation failed.' }
+        .\FrameTest.exe
+        if ($LASTEXITCODE) { throw 'Late frame test failed.' }
+    }
     if ($Video) {
         $env:PATH="$pwd\ucrt64\bin;$savedPath"
         $env:TMP=$env:TEMP="$pwd"

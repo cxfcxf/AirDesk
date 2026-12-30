@@ -55,7 +55,7 @@ async function probe() {
       GST_REGISTRY_1_0:path.join(__dirname,'test.bin'), GST_REGISTRY_FORK:'no',
       PATH:cwd+';'+process.env.SystemRoot+'\\System32'};
     child = spawn(path.join(cwd,'uxplay.exe'),
-      ['-n',name,'-nh','-vs','d3d11videosink fullscreen-toggle-mode=none'],
+      ['-n',name,'-nh','-vs','d3d11videosink fullscreen-toggle-mode=none max-lateness=180000000 qos=false'],
       {cwd, env, windowsHide:true});
     child.stdout.resume();
     const lines = require('node:readline').createInterface({input:child.stderr});

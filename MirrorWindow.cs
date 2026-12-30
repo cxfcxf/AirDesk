@@ -10,6 +10,9 @@ using System.Windows.Threading;
 
 // Only manage the visible GStreamer window belonging to our receiver process.
 internal sealed class MirrorWindow {
+    // Allow normal jitter and only skip stale pictures after decoding.
+    // GStreamer expresses max-lateness in nanoseconds.
+    internal const string VideoSink="d3d11videosink fullscreen-toggle-mode=none max-lateness=180000000 qos=false";
     [StructLayout(LayoutKind.Sequential)] struct Point { public int X,Y; }
     [StructLayout(LayoutKind.Sequential)] struct Rect { public int L,T,R,B; }
     [StructLayout(LayoutKind.Sequential)] struct Placement {

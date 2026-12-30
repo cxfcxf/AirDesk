@@ -31,4 +31,7 @@ test-portable/
 !/build/discovery.cjs
 !/build/PowerTest.cs
 !/build/VideoTest.cs
+!/build/FrameTest.cs
 !/build/VideoCursor.h
+!/build/PlaybackClock.h
+!/build/PlaybackClockTest.cpp

@@ -65,7 +65,7 @@ internal static class VideoTest {
         var w=new MirrorWindow();
         gst_init(IntPtr.Zero,IntPtr.Zero);
         IntPtr e;
-        var pipe=gst_parse_launch("fakesrc sizetype=fixed sizemax=921600 filltype=zero num-buffers=1 ! video/x-raw,format=BGRA,width=640,height=360,framerate=30/1 ! d3d11videosink fullscreen-toggle-mode=none sync=false",out e);
+        var pipe=gst_parse_launch("fakesrc sizetype=fixed sizemax=921600 filltype=zero num-buffers=1 ! video/x-raw,format=BGRA,width=640,height=360,framerate=30/1 ! "+MirrorWindow.VideoSink+" sync=false",out e);
         if(e!=IntPtr.Zero || pipe==IntPtr.Zero) return 2;
         var original=Cursor();
         int x=-1,y=-1;

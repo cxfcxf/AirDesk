@@ -27,7 +27,7 @@ Set-Location AirDesk
 
 The first build downloads about 370 MB of source and dependencies and needs roughly 2.5 GB of free space. It verifies SHA-256 hashes, extracts a local MSYS2 UCRT64 toolchain, builds the receiver, and collects the runtime DLLs and media plugins. It does not install a system service. Keep `app\engine` beside `app\AirDesk.exe`.
 
-After changing only the Windows interface, close AirDesk and run `.\Build.ps1` to recompile the controller. For native receiver changes, edit `build/integrate.cjs` and rerun the full build. That script applies the AirDesk changes to the pinned upstream source.
+After changing only the Windows interface, close AirDesk and run `.\Build.ps1` to recompile the controller. For native receiver changes, edit `build/integrate.cjs`, `build/PlaybackClock.h` or `build/VideoCursor.h` and rerun the full build. That script applies the AirDesk changes to the pinned upstream source.
 
 ## Connect an iPad or iPhone
 
@@ -37,6 +37,12 @@ After changing only the Windows interface, close AirDesk and run `.\Build.ps1` t
 4. Select your receiver. To disconnect, open Screen Mirroring again and tap **Stop Mirroring**.
 
 If you hear audio without a picture, check that you used Screen Mirroring. The audio output picker can start an audio-only session. Protected video may appear black. The mirrored picture keeps the source device's aspect ratio.
+
+## Playback timing
+
+AirDesk uses a shared playback clock for mirrored audio and video. It continuously updates the clock mapping using the sender’s timing estimates and recent video arrival times. If timing estimates are unavailable, it uses frame arrivals alone. The clock adjusts gradually to small changes and resets on a new stream or a large timestamp jump.
+
+AirDesk schedules video up to 120 ms ahead and limits the decoded queue to four frames or 120 ms, whichever comes first. The renderer can skip frames more than 180 ms late to catch up after a stall. These are internal playback limits. Total delay also depends on the sender, network and hardware.
 
 ## Network access
 
@@ -55,6 +61,7 @@ Run these commands from the repository root after building.
 | Command | What it checks |
 | --- | --- |
 | `.\build\Test.ps1` | Windows display and sleep requests during simulated stream transitions, failure, and shutdown |
+| `.\build\Test.ps1 -Frames` | Simulates long playback with clock drift, network jitter and stalls. Checks how a hidden Direct3D window handles recoverable and stale frames. |
 | `.\build\Test.ps1 -Video` | Shows a blank Direct3D window, toggles full screen and briefly moves the pointer to test hiding and restoring it. Run on an unlocked desktop and leave the mouse and keyboard idle during the test. |
 | `.\build\Test.ps1 -Discovery` | Starts a password-free test receiver twice. Checks Wi-Fi announcements before any test query, multicast and direct replies, the current port, and shutdown notices |
 

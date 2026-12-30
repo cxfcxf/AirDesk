@@ -197,7 +197,7 @@ class AirDesk {
                 if (closing) return;
                 Find<TextBlock>("Network").Text+="    ·    Local access on";
             }
-            string args="-n \"" + name + "\" -nh -vs \"d3d11videosink fullscreen-toggle-mode=none\"" + (sound.IsChecked==true ? "" : " -as 0");
+            string args="-n \"" + name + "\" -nh -vs \"" + MirrorWindow.VideoSink + "\"" + (sound.IsChecked==true ? "" : " -as 0");
             var info=new ProcessStartInfo(Path.Combine(engine,"uxplay.exe"),args) {
                 WorkingDirectory=engine, UseShellExecute=false, CreateNoWindow=true,
                 RedirectStandardInput=true, RedirectStandardOutput=true, RedirectStandardError=true
